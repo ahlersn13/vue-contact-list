@@ -1,0 +1,24 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vue</title>
+  <script src="https://unpkg.com/vue@next"></script>
+</head>
+<body>
+
+  <div id="app">
+    <h1> {{ message }}</h1>
+
+    <p>{{ contacts[0].name }} - {{ contacts[0].email }} </p>
+    <p>{{ contacts[0].age }} </p>
+
+    <button @click="contacts[0].age++">Increase age</button>
+
+    <br>
+    <br>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
