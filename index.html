@@ -2,20 +2,45 @@
 <head>
   <meta charset="UTF-8">
   <title>Vue</title>
-  <script src="https://unpkg.com/vue@next"></script>
+  <script src="https://unpkg.com/vue@latest"></script>
 </head>
 <body>
 
   <div id="app">
     <h1> {{ message }}</h1>
+      <button @click="edit = !edit">
+        {{ edit ? 'Turn on email edit' : 'Turn off email edit'}}
+      </button>
+          
+      <button @click="showDetails = !showDetails">
+        {{showDetails ? 'Collapse Details' : 'Expand Details'  }}
+      </button>
+      <br>
+      <br>
 
-    <p>{{ contacts[0].name }} - {{ contacts[0].email }} </p>
-    <p>{{ contacts[0].age }} </p>
 
-    <button @click="contacts[0].age++">Increase age</button>
+      <div v-for="(contact, index) in contacts"> 
+        <div><strong>{{ contact.name }}</strong></div> <!--Separated name from details to always show and made bold-->
+      
 
-    <br>
-    <br>
+      <div v-show="showDetails">
+        <p>Phone: {{ contact.phone }}</p>   <!--Added phone number field-->
+        <p>Email: 
+          <span v-if="edit">{{ contact.email }}</span>
+          <input v-else type="text" v-model="contact.email">
+        </p>
+        <p>Age: {{ contact.age }}</p>       
+        <button @click="contact.age++">Increase age</button><br><br> <!--Moved inside expanded details-->
+        <a v-bind:href="contact.link" target="_blank">Linkedin</a>
+
+
+ 
+      </div>
+      <br>
+      <hr> <!--Added horizontal line to help with readability and went to 1 line break-->
+
+ 
+    </div>
 
   </div>
 

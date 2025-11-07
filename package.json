@@ -1,0 +1,15 @@
+{
+  "name": "homework-6-ahlersn13",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2"
+  }
+}

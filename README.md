@@ -8,7 +8,8 @@ Check the index.html and look for the <script src="https://unpkg.com/vue@next"><
 3. Please check app.js and see the field showDetails which is set to false. Use that field and update it for toggle function.
 4. Open index.html and use v-show directive to show details for the contacts. (https://vuejs.org/v2/guide/conditional.html#v-show)
 5. You may achieve the same results using v-if directive. Check the documentation and explain when you would use v-show instead of v-if.
-6. I would use v-show when ...
+6. I would use v-show when ... ***Something needs to be toggled frequently. V-if has a higher toggle cost, whereas v-show is a higher initial render
+                v-if creates and destroys everytime, whereas v-show is always rendered, but toggles on/off***
 7. Right now the app is showing only one contact. Please update the index.html to show all the contacts. (Hint: https://vuejs.org/v2/guide/list.html#v-for-with-an-Object)
 8. You may use the contacts from homework 5 and add an "age" field for all contacts.
 9. You can use the v-model directive to create two-way data bindings and update select elements. https://vuejs.org/v2/guide/forms.html
